@@ -1,0 +1,16 @@
+# Dependencies
+/node_modules
+/Backend/node_modules
+/Frontend/node_modules
+
+# Build output
+/Backend/dist
+/Frontend/build
+/Frontend/out
+
+# Logs
+*.log
+
+# OS files
+.DS_Store
+Thumbs.db
